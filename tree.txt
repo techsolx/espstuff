@@ -1,0 +1,15 @@
+.
+├── app
+│   └── 8266-Troubleshoot.py
+├── esp32_firmware
+│   └── ESP32_GENERIC-20260824-v1.29.0.bin
+├── esp8266_firmware
+│   └── ESP8266_GENERIC-20260824-v1.29.0.bin
+├── esptool_commands
+│   └── esptool_commands.txt
+├── LICENSE
+├── README.md
+├── requirements.txt
+└── tree.txt
+
+5 directories, 8 files

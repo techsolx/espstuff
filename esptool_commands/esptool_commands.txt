@@ -1,0 +1,5 @@
+esptool --port /dev/ttyUSB0 --chip auto --baud 4800 flash-id
+esptool flash-id
+esptool --port /dev/ttyUSB0 --trace --baud 9600 read-mac
+esptool --verbose --port /dev/ttyUSB0 --chip esp8266 --erase-all
+esptool --verbose --port /dev/ttyUSB0 write-flash --flash-size keep --flash-mode keep --eraseall 0 ESP8266_GENERIC-20260824-v1.29.0.bin

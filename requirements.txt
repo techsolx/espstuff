@@ -1,0 +1,5 @@
+adafruit-ampy
+black
+esptool
+pre-commit
+rshell
