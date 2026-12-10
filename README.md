@@ -14,6 +14,8 @@ Get an ESP chip, flash it with Micropython, using [esptool](https://docs.espress
 
 File structure layout:
 
+```bash
+
 ├── app
 │   └── 8266-Troubleshoot.py
 ├── esp32_firmware
@@ -25,7 +27,7 @@ File structure layout:
 ├── LICENSE
 ├── README.md
 └── requirements.txt
-
+```
 
 The ESP8266 I am using are a [WEMOS D1 Mini](https://www.wemos.cc/en/latest/d1/d1_mini.html)
 Flashed with [Micropython](https://micropython.org/download/?mcu=esp8266)
